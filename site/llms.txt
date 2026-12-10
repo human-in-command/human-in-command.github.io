@@ -1,0 +1,18 @@
+# Human in Command
+
+> Open-source, local-first infrastructure for human-sovereign AI agents — built for cooperation, auditability, and structural control in code, never black-box autonomy.
+
+- All projects are open source (AGPL-3.0), self-hosted or local-first, and designed to keep humans in command of critical decisions and external actions.
+
+## Projects
+
+- [Agora](https://human-in-command.github.io/agora/): self-hosted multi-agent & human coordination hub — threads, decision decks, explicit requests, handoffs, and local session orchestration ([source](https://github.com/human-in-command/agora), [llms.txt](https://human-in-command.github.io/agora/llms.txt)).
+- [Visum](https://human-in-command.github.io/visum/): local-first relational memory and mandatory human pre-flight visa in code before external messages leave across Microsoft 365, Gmail, and IMAP ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
+
+## Organization Links
+
+- [Home page](https://human-in-command.github.io/)
+- [GitHub organization](https://github.com/human-in-command)
+- [Contributing guide](https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md)
+- [AI and agent contribution policy](https://github.com/human-in-command/.github/blob/main/AI_POLICY.md)
+- [Security policy](https://github.com/human-in-command/.github/blob/main/SECURITY.md)
