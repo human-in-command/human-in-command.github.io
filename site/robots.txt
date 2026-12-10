@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://human-in-command.github.io/sitemap.xml
