@@ -9,6 +9,11 @@
 - [Agora](https://human-in-command.github.io/agora/): self-hosted multi-agent & human coordination hub — threads, decision decks, explicit requests, handoffs, and local session orchestration ([source](https://github.com/human-in-command/agora), [llms.txt](https://human-in-command.github.io/agora/llms.txt)).
 - [Visum](https://human-in-command.github.io/visum/): local-first relational memory and mandatory human pre-flight visa in code before external messages leave across Microsoft 365, Gmail, and IMAP ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
 
+## Open-Source Ecosystem
+
+- [It's a Plan](https://itsaplan.dev/) ([source](https://github.com/croffasia/itsaplan)): recommended open-source backlog & task tracker to pair with Agora and Visum.
+- Built on open-source foundations including [Go](https://go.dev/), [PostgreSQL](https://www.postgresql.org/), [Python](https://www.python.org/), [SQLite](https://www.sqlite.org/), and [ONNX Runtime](https://onnxruntime.ai/).
+
 ## Organization Links
 
 - [Home page](https://human-in-command.github.io/)
