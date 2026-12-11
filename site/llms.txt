@@ -6,8 +6,8 @@
 
 ## Projects
 
-- [Agora](https://human-in-command.github.io/agora/): self-hosted multi-agent & human coordination hub — threads, decision decks, explicit requests, handoffs, and local session orchestration ([source](https://github.com/human-in-command/agora), [llms.txt](https://human-in-command.github.io/agora/llms.txt)).
-- [Visum](https://human-in-command.github.io/visum/): local-first relational memory and mandatory human pre-flight visa in code before external messages leave across Microsoft 365, Gmail, and IMAP ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
+- [Agora](https://human-in-command.github.io/agora/): where your AIs become a team, on your own machines, and you have the last word — threads, decision decks, explicit requests, handoffs, and multi-machine orchestration ([source](https://github.com/human-in-command/agora), [llms.txt](https://human-in-command.github.io/agora/llms.txt)).
+- [Visum](https://human-in-command.github.io/visum/): knows who said what across your email, Teams, and calendar, and nothing leaves without you — local-first relational memory and mandatory human pre-flight approval in code ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
 
 ## Open-Source Ecosystem
 
