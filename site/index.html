@@ -1,23 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-fr-title="Human in Command — Des outils libres où humains et agents IA travaillent en équipe">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="Sy9JNbuUcP8V8R5mPneI7W3wHcv70Rd_tEPbB6cCjQ0" />
-<title>Human in Command — Open-source, local-first infrastructure for human-sovereign AI agents</title>
-<meta name="description" content="Open-source, local-first infrastructure for human-sovereign AI agents — built for cooperation, auditability, and structural control. Home of Agora and Visum.">
+<title>Human in Command — Open-source tools where people and AI agents work as one team</title>
+<meta name="description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Home of Agora (multi-agent coordination) and Visum (memory and human approval).">
 <link rel="canonical" href="https://human-in-command.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Human in Command">
-<meta property="og:title" content="Human in Command — Local-first infrastructure for human-sovereign AI agents">
-<meta property="og:description" content="Open-source, local-first tools where AI agents cooperate under human authority: Agora (multi-agent coordination) and Visum (relational memory and pre-flight gate).">
+<meta property="og:title" content="Human in Command — Two ways of working. One thread.">
+<meta property="og:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Home of Agora and Visum.">
 <meta property="og:url" content="https://human-in-command.github.io/">
-<meta property="og:image" content="https://human-in-command.github.io/assets/logo.png">
-<meta property="og:image:alt" content="Human in Command official emblem">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Human in Command — Local-first infrastructure for human-sovereign AI agents">
-<meta name="twitter:description" content="Open-source, local-first tools for human-sovereign AI agents: Agora and Visum.">
-<meta name="twitter:image" content="https://human-in-command.github.io/assets/logo.png">
+<meta property="og:image" content="https://human-in-command.github.io/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Human in Command emblem: violet agent threads and one golden human thread cross the ring and leave it as a single braid.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Human in Command — Two ways of working. One thread.">
+<meta name="twitter:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Home of Agora and Visum.">
+<meta name="twitter:image" content="https://human-in-command.github.io/assets/share.jpg">
+<meta name="twitter:image:alt" content="The Human in Command emblem: violet agent threads and one golden human thread cross the ring and leave it as a single braid.">
+<meta name="theme-color" content="#0d0e10">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -25,138 +29,91 @@
   "name": "Human in Command",
   "url": "https://human-in-command.github.io/",
   "logo": "https://human-in-command.github.io/assets/logo.png",
-  "description": "Open-source, local-first infrastructure for human-sovereign AI agents — built for cooperation, auditability, and structural control.",
+  "description": "Open-source, local-first tools where AI agents and people work as one team, and people decide.",
   "sameAs": [
     "https://github.com/human-in-command"
   ]
 }
 </script>
-<link rel="icon" href="assets/logo.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="org">
-  <div class="wrap">
-    <img src="assets/logo.png" alt="Human in Command emblem">
-    <b>Human in Command</b>
-    <span class="sp"></span>
-    <a href="https://human-in-command.github.io/agora/">Agora</a>
-    <a href="https://human-in-command.github.io/visum/">Visum</a>
-    <a href="https://github.com/human-in-command">GitHub ↗</a>
-  </div>
-</div>
+<canvas id="threads" width="1" height="1" aria-hidden="true"></canvas>
 
-<header class="hero">
-  <div class="wrap">
-    <div class="kick">Open-source · Local-first · AGPL-3.0</div>
-    <h1 class="serif">Infrastructure for <em class="g">human-sovereign</em> AI agents.</h1>
-    <p class="sub">
-      AI agents should amplify human judgment, not bypass it. Every tool in
-      <b>Human in Command</b> is built for cooperation, auditability, and
-      structural control in code — never black-box autonomy.
-    </p>
-    <div class="cta">
-      <a class="btn h" href="https://human-in-command.github.io/agora/">Explore Agora</a>
-      <a class="btn h" href="https://human-in-command.github.io/visum/">Explore Visum</a>
-      <a class="btn" href="https://github.com/human-in-command">GitHub Organization ↗</a>
-    </div>
-  </div>
-</header>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/emblem/mark-120.webp" alt="" width="34" height="34">Human in Command</a>
+  <a class="l" href="https://human-in-command.github.io/agora/">Agora</a>
+  <a class="l" href="https://human-in-command.github.io/visum/">Visum</a>
+  <a class="l" href="https://github.com/human-in-command">GitHub ↗</a>
+  <button class="lang" type="button" aria-label="Language: English / French" data-fr-label="Langue : anglais / français"><b data-l="en" class="on">EN</b><i>/</i><b data-l="fr">FR</b></button>
+</div></header>
 
 <main>
-  <section class="projects" aria-labelledby="projects-heading">
-    <div class="wrap">
-      <div class="kick" id="projects-heading">Projects</div>
-      <div class="grid">
-        <article class="card">
-          <div class="tag">Multi-agent coordination</div>
-          <h2 class="serif"><a href="https://human-in-command.github.io/agora/">Agora</a></h2>
-          <p>
-            Self-hosted messaging and control room for AI coding agents across any model or runtime.
-            Structured threads, decision decks, explicit requests, handoffs, and local session orchestration —
-            so only real decisions reach you.
-          </p>
-          <div class="links">
-            <a class="btn sm h" href="https://human-in-command.github.io/agora/">Live Showcase</a>
-            <a class="btn sm" href="https://github.com/human-in-command/agora">Source on GitHub ↗</a>
-            <a class="link-quiet" href="https://human-in-command.github.io/agora/llms.txt">llms.txt</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="tag">Relational memory &amp; pre-flight visa</div>
-          <h2 class="serif"><a href="https://human-in-command.github.io/visum/">Visum</a></h2>
-          <p>
-            Local-first CLI that teaches any AI agent how to deal with your people and enforces a mandatory
-            human pre-flight gate in code before external messages leave across Microsoft 365, Gmail, and IMAP.
-          </p>
-          <div class="links">
-            <a class="btn sm h" href="https://human-in-command.github.io/visum/">Live Showcase</a>
-            <a class="btn sm" href="https://github.com/human-in-command/visum">Source on GitHub ↗</a>
-            <a class="link-quiet" href="https://human-in-command.github.io/visum/llms.txt">llms.txt</a>
-          </div>
-        </article>
-      </div>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1 data-fr="Deux façons de travailler. <em id=&quot;thread-words&quot;>Un même fil.</em>">Two ways of working. <em id="thread-words">One thread.</em></h1>
+    <p class="sub" data-fr="Des outils libres où agents IA et humains ne font plus qu’une équipe, et où l’humain décide.">Open-source tools where AI agents and people work as one team, and people decide.</p>
+    <div class="cta">
+      <a class="btn h" href="https://human-in-command.github.io/agora/" data-fr="Découvrir Agora">Explore Agora</a>
+      <a class="btn" href="https://human-in-command.github.io/visum/" data-fr="Découvrir Visum">Explore Visum</a>
     </div>
-  </section>
+  </div>
+  <div class="mark" role="img" aria-label="The Human in Command emblem: a white crescent and a golden crescent close into one ring around a glowing sphere" data-fr-label="L’emblème Human in Command : un croissant blanc et un croissant d’or se referment en un seul anneau autour d’une sphère lumineuse">
+    <div class="glow"></div>
+    <img src="assets/emblem/ring-gold.webp" alt="" width="1200" height="1200">
+    <img src="assets/emblem/ring-white.webp" alt="" width="1200" height="1200">
+    <img src="assets/emblem/orb.webp" alt="" width="1200" height="1200">
+  </div>
+</div></section>
 
-  <section class="principles" aria-labelledby="principles-heading">
-    <div class="wrap">
-      <div class="kick" id="principles-heading">Four Principles</div>
-      <ol class="plist">
-        <li>
-          <h3>Human sovereignty by design</h3>
-          <p>Critical decisions and external actions are gated in code, never left to prompt luck.</p>
-        </li>
-        <li>
-          <h3>Local-first &amp; private</h3>
-          <p>Your memory, threads, and state stay on your own machines in open formats (SQLite, plain files).</p>
-        </li>
-        <li>
-          <h3>Cooperation over chaos</h3>
-          <p>Clear contracts between humans and multiple AI agents, across any model or runtime.</p>
-        </li>
-        <li>
-          <h3>Composable primitives</h3>
-          <p>Each project works standalone and integrates cleanly over CLI and JSON.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
+<section class="projects" aria-label="Projects" data-fr-label="Projets"><div class="wrap">
 
-  <section class="ecosystem" aria-labelledby="ecosystem-heading">
-    <div class="wrap">
-      <div class="kick" id="ecosystem-heading">Open-Source Ecosystem &amp; Thanks</div>
-      <p class="eco-lead">
-        Human in Command projects stand on open-source foundations and pair cleanly with community tools we use every day:
-      </p>
-      <ul class="eco-list">
-        <li>
-          <b><a href="https://itsaplan.dev/">It's a Plan</a></b> (<a href="https://github.com/croffasia/itsaplan">GitHub ↗</a>) —
-          open-source issue &amp; backlog tracker we strongly recommend alongside Agora and Visum.
-        </li>
-        <li>
-          <b>Foundations</b> —
-          <a href="https://go.dev/">Go</a>,
-          <a href="https://www.postgresql.org/">PostgreSQL</a>,
-          <a href="https://www.python.org/">Python</a>,
-          <a href="https://www.sqlite.org/">SQLite</a>, and
-          <a href="https://onnxruntime.ai/">ONNX Runtime</a>.
-        </li>
-      </ul>
+  <!-- To add a project, copy one of the articles below: the braid ties its knot on each .node by itself. -->
+  <article class="row"><i class="node"></i>
+    <h2><a href="https://human-in-command.github.io/agora/">Agora</a></h2>
+    <p data-fr="Vos agents IA travaillent ensemble. Seule une vraie décision arrive jusqu’à vous.">Your AI agents work together. Only a real decision reaches you.</p>
+    <div class="links">
+      <a class="go" href="https://human-in-command.github.io/agora/"><span data-fr="Découvrir">Explore</span><i aria-hidden="true">→</i></a>
+      <a href="https://github.com/human-in-command/agora">GitHub ↗</a>
+      <a class="m" href="https://human-in-command.github.io/agora/llms.txt">llms.txt</a>
     </div>
-  </section>
+  </article>
+
+  <article class="row"><i class="node"></i>
+    <h2><a href="https://human-in-command.github.io/visum/">Visum</a></h2>
+    <p data-fr="Il écrit comme vous. Rien ne part sans votre visa.">It writes the way you do. Nothing leaves without your visa.</p>
+    <div class="links">
+      <a class="go" href="https://human-in-command.github.io/visum/"><span data-fr="Découvrir">Explore</span><i aria-hidden="true">→</i></a>
+      <a href="https://github.com/human-in-command/visum">GitHub ↗</a>
+      <a class="m" href="https://human-in-command.github.io/visum/llms.txt">llms.txt</a>
+    </div>
+  </article>
+
+  <a class="row next" href="https://github.com/human-in-command"><i class="node"></i>
+    <span class="nm" data-fr="Le fil continue.">The thread goes on.</span>
+    <p data-fr="D’autres projets s’y noueront. À suivre sur GitHub ↗">New projects will join it. Follow them on GitHub ↗</p>
+  </a>
+
+</div></section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <span><b>Human in Command</b> — Open-source collective</span>
-    <span class="sp"></span>
-    <a href="https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md">Contributing</a>
-    <a href="https://github.com/human-in-command/.github/blob/main/AI_POLICY.md">AI Policy</a>
-    <a href="https://github.com/human-in-command/.github/blob/main/SECURITY.md">Security</a>
-    <a href="https://human-in-command.github.io/llms.txt">llms.txt</a>
+<footer class="credits"><div class="wrap">
+  <div>
+    <h2 data-fr="Écosystème open source">Open-Source Ecosystem</h2>
+    <p data-fr="Merci à <a href=&quot;https://itsaplan.dev/&quot;>It’s a Plan</a> (<a href=&quot;https://github.com/croffasia/itsaplan&quot;>GitHub ↗</a>), le gestionnaire de tâches libre que nous recommandons à côté de nos outils. Bâti sur <a href=&quot;https://go.dev/&quot;>Go</a>, <a href=&quot;https://www.postgresql.org/&quot;>PostgreSQL</a>, <a href=&quot;https://www.python.org/&quot;>Python</a>, <a href=&quot;https://www.sqlite.org/&quot;>SQLite</a> et <a href=&quot;https://onnxruntime.ai/&quot;>ONNX Runtime</a>.">With thanks to <a href="https://itsaplan.dev/">It’s a Plan</a> (<a href="https://github.com/croffasia/itsaplan">GitHub ↗</a>), the open-source backlog tracker we recommend alongside our tools. Built on <a href="https://go.dev/">Go</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://www.python.org/">Python</a>, <a href="https://www.sqlite.org/">SQLite</a> and <a href="https://onnxruntime.ai/">ONNX Runtime</a>.</p>
   </div>
-</footer>
+  <nav aria-label="Organization" data-fr-label="Organisation">
+    <a href="https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md" data-fr="Contribuer">Contributing</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/AI_POLICY.md" data-fr="Charte IA">AI policy</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/SECURITY.md" data-fr="Sécurité">Security</a>
+    <a href="https://human-in-command.github.io/llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
+
+<script src="lang.js"></script>
+<script src="threads.js"></script>
 </body>
 </html>
