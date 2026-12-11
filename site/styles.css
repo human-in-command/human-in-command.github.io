@@ -100,7 +100,7 @@ em.g { font-style: italic; color: var(--bronze); }
 .link-quiet { font: 500 13px var(--mono); color: var(--faint); margin-left: auto; }
 .link-quiet:hover { color: var(--ink); text-decoration: underline; }
 
-.principles { padding: clamp(40px, 6vw, 72px) 0; }
+.principles { padding: clamp(40px, 6vw, 72px) 0; border-bottom: 1px solid var(--line); }
 .plist {
   list-style: none;
   padding: 0;
@@ -111,6 +111,22 @@ em.g { font-style: italic; color: var(--bronze); }
 }
 .plist h3 { font: 600 16px/1.35 var(--sans); margin-bottom: 6px; }
 .plist p { font-size: 15px; color: var(--mute); }
+
+.ecosystem { padding: clamp(32px, 5vw, 56px) 0; }
+.eco-lead { margin-top: 14px; font-size: 15px; color: var(--mute); max-width: 64ch; }
+.eco-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15px;
+  color: var(--mute);
+}
+.eco-list b { color: var(--ink); font-weight: 600; }
+.eco-list a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.eco-list a:hover { text-decoration-color: var(--bronze); color: var(--bronze); }
 
 .foot {
   border-top: 1px solid var(--line);
