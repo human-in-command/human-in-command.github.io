@@ -1,18 +1,21 @@
 # Human in Command
 
-> Open-source, local-first infrastructure for human-sovereign AI agents — built for cooperation, auditability, and structural control in code, never black-box autonomy.
+> Humans and AI. One weave. Open-source, local-first tools where AI agents and people work as one team, and people decide — no embedded AI, zero tokens consumed by our tools, boundaries enforced in configurable code instead of bloated prompts.
 
-- All projects are open source (AGPL-3.0), self-hosted or local-first, and designed to keep humans in command of critical decisions and external actions.
+- All projects are open source (GNU AGPL-3.0), self-hosted or local-first, and designed to keep humans in command of critical decisions and external actions.
 
 ## Projects
 
-- [Agora](https://human-in-command.github.io/agora/): where your AIs become a team, on your own machines, and you have the last word — threads, decision decks, explicit requests, handoffs, and multi-machine orchestration ([source](https://github.com/human-in-command/agora), [llms.txt](https://human-in-command.github.io/agora/llms.txt)).
-- [Visum](https://human-in-command.github.io/visum/): knows who said what across your email, Teams, and calendar, and nothing leaves without you — local-first relational memory and mandatory human pre-flight approval in code ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
+- [Odea](https://human-in-command.github.io/odea/): one provider-agnostic interface where your AIs become a team across your own machines, from solo builder to multi-tenant organization — native CLI harnesses and local models (Ollama, vLLM), repo-level Zero Data Retention (ZDR) isolation, decision decks, and server-enforced guardrails ([source](https://github.com/human-in-command/odea), [llms.txt](https://human-in-command.github.io/odea/llms.txt)).
+- [Visum](https://human-in-command.github.io/visum/): local SQLite relational memory and code-enforced send gate for email, Teams, and calendar — zero third-party mail SaaS, zero embedded AI, compatible with any CLI agent or local model; a local guardrail, not a vault ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
 
-## Open-Source Ecosystem
+## Companions of the weave
 
-- [It's a Plan](https://itsaplan.dev/) ([source](https://github.com/croffasia/itsaplan)): recommended open-source backlog & task tracker to pair with Agora and Visum.
-- Built on open-source foundations including [Go](https://go.dev/), [PostgreSQL](https://www.postgresql.org/), [Python](https://www.python.org/), [SQLite](https://www.sqlite.org/), and [ONNX Runtime](https://onnxruntime.ai/).
+Other open-source tools run alongside Odea and Visum in our daily work:
+
+- [It's a Plan](https://itsaplan.dev/) ([source](https://github.com/croffasia/itsaplan)): self-hosted task tracker, a backbone of our daily workflow that could almost be part of the suite.
+- [Ollama](https://ollama.com/), [vLLM](https://docs.vllm.ai/), and [OpenCode](https://opencode.ai/): local models and open CLI agent on your own hardware.
+- [ONNX Runtime](https://onnxruntime.ai/): lightweight on-device inference powering Visum's local semantic search.
 
 ## Organization Links
 
