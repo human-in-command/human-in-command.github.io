@@ -1,25 +1,24 @@
 # Human in Command
 
-> Humans and AI. One weave. Open-source, local-first tools where AI agents and people work as one team, and people decide — no embedded AI, zero tokens consumed by our tools, boundaries enforced in configurable code instead of bloated prompts.
+> Humans and AI. One weave. Open-source, local-first tools where AI agents and people work as one team, and people decide — neither Odea nor Visum is an AI, zero tokens consumed by our tools, boundaries enforced in configurable code instead of bloated prompts.
 
-- All projects are open source (GNU AGPL-3.0), self-hosted or local-first, and designed to keep humans in command of critical decisions and external actions.
+- All projects are open source (GNU AGPL-3.0), self-hosted or local-first, and designed to keep humans in command of critical decisions and external actions. Internal, unmodified use never requires publishing your own repositories; source is shared only if you distribute or expose a modified version over a network.
 
 ## Projects
 
-- [Odea](https://human-in-command.github.io/odea/): one provider-agnostic interface where your AIs become a team across your own machines, from solo builder to multi-tenant organization — native CLI harnesses and local models (Ollama, vLLM), repo-level Zero Data Retention (ZDR) isolation, decision decks, and server-enforced guardrails ([source](https://github.com/human-in-command/odea), [llms.txt](https://human-in-command.github.io/odea/llms.txt)).
-- [Visum](https://human-in-command.github.io/visum/): local SQLite relational memory and code-enforced send gate for email, Teams, and calendar — zero third-party mail SaaS, zero embedded AI, compatible with any CLI agent or local model; a local guardrail, not a vault ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
+- [Odea](https://human-in-command.github.io/odea/) (`v1.0`): one provider-agnostic interface where your AIs become a team across your own machines, from solo builder to multi-tenant organization — native CLI harnesses (Claude Code, Codex, Gemini, Cursor, OpenCode, Grok Build, ZCode, Pi, Mistral Vibe) and local models (Ollama, vLLM), repo-level Zero Data Retention (ZDR) isolation, decision decks, and server-enforced guardrails ([source](https://github.com/human-in-command/odea), [llms.txt](https://human-in-command.github.io/odea/llms.txt)).
+- [Visum](https://human-in-command.github.io/visum/) (`v1.0`): single static Go binary with local SQLite relational memory and a code-enforced send gate for email, Teams, calendar and optional phone bridges — zero third-party mail SaaS, zero embedded AI, compatible with any CLI agent or local model; a local guardrail, not a vault ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
 
 ## Companions of the weave
 
 Other open-source tools run alongside Odea and Visum in our daily work:
 
-- [It's a Plan](https://itsaplan.dev/) ([source](https://github.com/croffasia/itsaplan)): self-hosted task tracker, a backbone of our daily workflow that could almost be part of the suite.
 - [Ollama](https://ollama.com/), [vLLM](https://docs.vllm.ai/), and [OpenCode](https://opencode.ai/): local models and open CLI agent on your own hardware.
 - [ONNX Runtime](https://onnxruntime.ai/): lightweight on-device inference powering Visum's local semantic search.
 
 ## Organization Links
 
-- [Home page](https://human-in-command.github.io/)
+- [Home page (EN)](https://human-in-command.github.io/) · [Page d'accueil (FR)](https://human-in-command.github.io/fr/)
 - [GitHub organization](https://github.com/human-in-command)
 - [Contributing guide](https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md)
 - [AI and agent contribution policy](https://github.com/human-in-command/.github/blob/main/AI_POLICY.md)
