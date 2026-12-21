@@ -1,16 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" data-fr-title="Human in Command — Des outils libres où humains et agents IA travaillent en équipe">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="Sy9JNbuUcP8V8R5mPneI7W3wHcv70Rd_tEPbB6cCjQ0" />
 <title>Human in Command — Open-source tools where people and AI agents work as one team</title>
-<meta name="description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. No embedded AI, boundaries enforced in code. Home of Odea and Visum.">
+<meta name="description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.">
 <link rel="canonical" href="https://human-in-command.github.io/">
+<link rel="alternate" hreflang="en" href="https://human-in-command.github.io/">
+<link rel="alternate" hreflang="fr" href="https://human-in-command.github.io/fr/">
+<link rel="alternate" hreflang="x-default" href="https://human-in-command.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Human in Command">
 <meta property="og:title" content="Human in Command — Humans and AI. One weave.">
-<meta property="og:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. No embedded AI, boundaries enforced in code. Home of Odea and Visum.">
+<meta property="og:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.">
 <meta property="og:url" content="https://human-in-command.github.io/">
 <meta property="og:image" content="https://human-in-command.github.io/assets/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +21,7 @@
 <meta property="og:image:alt" content="The Human in Command emblem: violet agent threads and one golden human thread cross the ring and leave it as a single braid.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Human in Command — Humans and AI. One weave.">
-<meta name="twitter:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. No embedded AI, boundaries enforced in code. Home of Odea and Visum.">
+<meta name="twitter:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.">
 <meta name="twitter:image" content="https://human-in-command.github.io/assets/share.jpg">
 <meta name="twitter:image:alt" content="The Human in Command emblem: violet agent threads and one golden human thread cross the ring and leave it as a single braid.">
 <meta name="theme-color" content="#0d0e10">
@@ -29,7 +32,7 @@
   "name": "Human in Command",
   "url": "https://human-in-command.github.io/",
   "logo": "https://human-in-command.github.io/assets/logo.png",
-  "description": "Open-source, local-first tools where AI agents and people work as one team, and people decide. No embedded AI, boundaries enforced in code. Home of Odea and Visum.",
+  "description": "Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.",
   "sameAs": [
     "https://github.com/human-in-command"
   ]
@@ -38,7 +41,15 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>
+document.documentElement.classList.add('js');
+try {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q === 'fr') { localStorage.setItem('hic.site.lang', 'fr'); location.replace('fr/' + location.hash); }
+  else if (q === 'en') { localStorage.setItem('hic.site.lang', 'en'); }
+  else if (!localStorage.getItem('hic.site.lang') && (navigator.language || '').toLowerCase().startsWith('fr')) { location.replace('fr/' + location.hash); }
+} catch (e) { /* storage may be blocked */ }
+</script>
 </head>
 <body>
 <canvas id="threads" width="1" height="1" aria-hidden="true"></canvas>
@@ -48,20 +59,20 @@
   <a class="l" href="https://human-in-command.github.io/odea/">Odea</a>
   <a class="l" href="https://human-in-command.github.io/visum/">Visum</a>
   <a class="l" href="https://github.com/human-in-command">GitHub ↗</a>
-  <button class="lang" type="button" aria-label="Language: English / French" data-fr-label="Langue : anglais / français"><b data-l="en" class="on">EN</b><i>/</i><b data-l="fr">FR</b></button>
+  <a class="lang" href="fr/" hreflang="fr" lang="fr" aria-label="Version française" onclick="try{localStorage.setItem('hic.site.lang','fr')}catch(e){}"><b class="on">EN</b><i>/</i><b>FR</b></a>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
   <div>
-    <h1 data-fr="Humains et IA. <em id=&quot;thread-words&quot;>Une seule trame.</em>">Humans and AI. <em id="thread-words">One weave.</em></h1>
-    <p class="sub" data-fr="Des outils libres où agents IA et humains ne font plus qu’une équipe, et où l’humain décide.">Open-source tools where AI agents and people work as one team, and people decide.</p>
+    <h1>Humans and AI. <em id="thread-words">One weave.</em></h1>
+    <p class="sub">Open-source tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, no tokens to buy.</p>
     <div class="cta">
-      <a class="btn h" href="https://human-in-command.github.io/odea/" data-fr="Découvrir Odea">Explore Odea</a>
-      <a class="btn" href="https://human-in-command.github.io/visum/" data-fr="Découvrir Visum">Explore Visum</a>
+      <a class="btn h" href="https://human-in-command.github.io/odea/">Explore Odea</a>
+      <a class="btn" href="https://human-in-command.github.io/visum/">Explore Visum</a>
     </div>
   </div>
-  <div class="mark" role="img" aria-label="The Human in Command emblem: a white crescent and a golden crescent close into one ring around a glowing sphere" data-fr-label="L’emblème Human in Command : un croissant blanc et un croissant d’or se referment en un seul anneau autour d’une sphère lumineuse">
+  <div class="mark" role="img" aria-label="The Human in Command emblem: a white crescent and a golden crescent close into one ring around a glowing sphere">
     <div class="glow"></div>
     <img src="assets/emblem/ring-gold.webp" alt="" width="1200" height="1200">
     <img src="assets/emblem/ring-white.webp" alt="" width="1200" height="1200">
@@ -69,14 +80,15 @@
   </div>
 </div></section>
 
-<section class="projects" aria-label="Projects" data-fr-label="Projets"><div class="wrap">
+<section class="projects" aria-label="Projects"><div class="wrap">
 
   <!-- To add a project, copy one of the articles below: the braid ties its knot on each .node by itself. -->
   <article class="row"><i class="node"></i>
     <h2><a href="https://human-in-command.github.io/odea/">Odea</a></h2>
-    <p data-fr="Là où vos IA deviennent une équipe. Vous gardez le dernier mot.">Where your AIs become a team. You have the last word.</p>
+    <p>Where your AIs become a team. You have the last word.</p>
     <div class="links">
-      <a class="go" href="https://human-in-command.github.io/odea/"><span data-fr="Découvrir">Explore</span><i aria-hidden="true">→</i></a>
+      <a class="go" href="https://human-in-command.github.io/odea/"><span>Explore</span><i aria-hidden="true">→</i></a>
+      <a href="https://github.com/human-in-command/odea/releases/tag/v1.0.0">v1.0</a>
       <a href="https://github.com/human-in-command/odea">GitHub ↗</a>
       <a class="m" href="https://human-in-command.github.io/odea/llms.txt">llms.txt</a>
     </div>
@@ -84,17 +96,18 @@
 
   <article class="row"><i class="node"></i>
     <h2><a href="https://human-in-command.github.io/visum/">Visum</a></h2>
-    <p data-fr="Visum connaît vos échanges. Rien ne part sans vous.">Visum knows who said what. Nothing leaves without you.</p>
+    <p>Visum knows who said what. Nothing leaves without you.</p>
     <div class="links">
-      <a class="go" href="https://human-in-command.github.io/visum/"><span data-fr="Découvrir">Explore</span><i aria-hidden="true">→</i></a>
+      <a class="go" href="https://human-in-command.github.io/visum/"><span>Explore</span><i aria-hidden="true">→</i></a>
+      <a href="https://github.com/human-in-command/visum/releases/tag/v1.0.0">v1.0</a>
       <a href="https://github.com/human-in-command/visum">GitHub ↗</a>
       <a class="m" href="https://human-in-command.github.io/visum/llms.txt">llms.txt</a>
     </div>
   </article>
 
   <a class="row next" href="https://github.com/human-in-command"><i class="node"></i>
-    <span class="nm" data-fr="Le fil continue.">The thread goes on.</span>
-    <p data-fr="D’autres projets s’y noueront. À suivre sur GitHub ↗">New projects will join it. Follow them on GitHub ↗</p>
+    <span class="nm">The thread goes on.</span>
+    <p>New projects will join it. Follow them on GitHub ↗</p>
   </a>
 
 </div></section>
@@ -102,18 +115,18 @@
 
 <footer class="credits"><div class="wrap">
   <div>
-    <h2 data-fr="Dans la suite de la trame">Companions of the weave</h2>
-    <p data-fr="Nous n’avons pas tout construit, et d’autres projets libres travaillent chaque jour avec les nôtres. En premier lieu <a href=&quot;https://itsaplan.dev/&quot;>It’s a Plan</a> (<a href=&quot;https://github.com/croffasia/itsaplan&quot;>GitHub ↗</a>), gestionnaire de tâches auto-hébergé devenu une colonne vertébrale de notre quotidien au point qu’il pourrait presque faire partie de la suite ; et, à ses côtés, <a href=&quot;https://ollama.com/&quot;>Ollama</a>, <a href=&quot;https://docs.vllm.ai/&quot;>vLLM</a>, <a href=&quot;https://opencode.ai/&quot;>OpenCode</a> et <a href=&quot;https://onnxruntime.ai/&quot;>ONNX Runtime</a> pour les modèles, les agents et la recherche sur votre propre machine.">We did not build everything, and other open-source projects work alongside ours every day. First, <a href="https://itsaplan.dev/">It’s a Plan</a> (<a href="https://github.com/croffasia/itsaplan">GitHub ↗</a>), a self-hosted task tracker so central to our daily workflow that it could almost be part of the suite; alongside it, <a href="https://ollama.com/">Ollama</a>, <a href="https://docs.vllm.ai/">vLLM</a>, <a href="https://opencode.ai/">OpenCode</a> and <a href="https://onnxruntime.ai/">ONNX Runtime</a> for local models, open agents and on-device search.</p>
+    <h2>Companions of the weave</h2>
+    <p>We did not build everything, and other open-source projects work alongside ours every day: <a href="https://ollama.com/">Ollama</a>, <a href="https://docs.vllm.ai/">vLLM</a>, <a href="https://opencode.ai/">OpenCode</a> and <a href="https://onnxruntime.ai/">ONNX Runtime</a> for local models, open agents and on-device search.</p>
+    <p style="margin-top:10px">GNU AGPL-3.0 · Version 1.0 — internal, unmodified use never requires publishing your own repositories; source is shared only if you distribute or expose a modified version over a network.</p>
   </div>
-  <nav aria-label="Organization" data-fr-label="Organisation">
-    <a href="https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md" data-fr="Contribuer">Contributing</a>
-    <a href="https://github.com/human-in-command/.github/blob/main/AI_POLICY.md" data-fr="Charte IA">AI policy</a>
-    <a href="https://github.com/human-in-command/.github/blob/main/SECURITY.md" data-fr="Sécurité">Security</a>
+  <nav aria-label="Organization">
+    <a href="https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md">Contributing</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/AI_POLICY.md">AI policy</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/SECURITY.md">Security</a>
     <a href="https://human-in-command.github.io/llms.txt">llms.txt</a>
   </nav>
 </div></footer>
 
-<script src="lang.js"></script>
 <script src="threads.js"></script>
 </body>
 </html>
