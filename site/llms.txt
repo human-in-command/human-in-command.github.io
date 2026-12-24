@@ -6,8 +6,8 @@
 
 ## Projects
 
-- [Odea](https://human-in-command.github.io/odea/) (`v1.0`): one provider-agnostic interface where your AIs become a team across your own machines, from solo builder to multi-tenant organization — native CLI harnesses (Claude Code, Codex, Gemini, Cursor, OpenCode, Grok Build, ZCode, Pi, Mistral Vibe) and local models (Ollama, vLLM), repo-level Zero Data Retention (ZDR) isolation, decision decks, and server-enforced guardrails ([source](https://github.com/human-in-command/odea), [llms.txt](https://human-in-command.github.io/odea/llms.txt)).
-- [Visum](https://human-in-command.github.io/visum/) (`v1.0`): single static Go binary with local SQLite relational memory and a code-enforced send gate for email, Teams, calendar and optional phone bridges — zero third-party mail SaaS, zero embedded AI, compatible with any CLI agent or local model; a local guardrail, not a vault ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
+- [Odea](https://human-in-command.github.io/odea/): one provider-agnostic interface where your AIs become a team across your own machines, from solo builder to multi-tenant organization — native CLI harnesses (Claude Code, Codex, Gemini, Cursor, OpenCode, Grok Build, ZCode, Pi, Mistral Vibe) and local models (Ollama, vLLM), repo-level Zero Data Retention (ZDR) isolation, decision decks, and server-enforced guardrails ([source](https://github.com/human-in-command/odea), [llms.txt](https://human-in-command.github.io/odea/llms.txt)).
+- [Visum](https://human-in-command.github.io/visum/): single static Go binary with local SQLite relational memory and a code-enforced send gate for email, Teams, calendar and optional phone bridges — zero third-party mail SaaS, zero embedded AI, compatible with any CLI agent or local model; a local guardrail, not a vault ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
 
 ## Companions of the weave
 
