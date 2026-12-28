@@ -1,0 +1,12 @@
+/* Chinese, Japanese and Korean use the fonts of the device: nothing to download. */
+:root[lang="zh-Hans"]{--serif:"Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong",SimSun,serif;--sans:"PingFang SC","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;--mono:"Geist Mono","Noto Sans Mono CJK SC","Microsoft YaHei",ui-monospace,monospace}
+:root[lang="zh-Hant"]{--serif:"Noto Serif CJK TC","Source Han Serif TC","Songti TC",PMingLiU,serif;--sans:"PingFang TC","Noto Sans CJK TC","Source Han Sans TC","Microsoft JhengHei",system-ui,sans-serif;--mono:"Geist Mono","Noto Sans Mono CJK TC","Microsoft JhengHei",ui-monospace,monospace}
+:root[lang="ja"]{--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Source Han Serif JP",serif;--sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans CJK JP",system-ui,sans-serif;--mono:"Geist Mono","Noto Sans Mono CJK JP","Yu Gothic",ui-monospace,monospace}
+:root[lang="ko"]{--serif:"AppleMyungjo","Noto Serif CJK KR","Source Han Serif KR",Batang,serif;--sans:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR","Source Han Sans KR",system-ui,sans-serif;--mono:"Geist Mono","Noto Sans Mono CJK KR","Malgun Gothic",ui-monospace,monospace;word-break:keep-all}
+.brand,.row h2{font-family:Fraunces,Georgia,serif}
+h1,.row .nm{font-variation-settings:normal;letter-spacing:0}
+h1{line-height:1.15;text-wrap:balance}
+h1 em,.next .nm{font-style:normal}
+body{line-height:1.65}
+:root[lang="ja"] h1{word-break:auto-phrase}
+:root:is([lang="zh-Hans"],[lang="zh-Hant"]) h1{word-break:keep-all}
