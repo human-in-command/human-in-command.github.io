@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human in Command — Herramientas libres donde personas y agentes de IA forman equipo</title>
+<meta name="description" content="Herramientas libres y locales donde los agentes de IA y las personas forman un solo equipo, y deciden las personas. Odea orquesta tus agentes, Visum vela por tus conversaciones. Los límites se aplican en el código.">
+<link rel="canonical" href="https://human-in-command.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://human-in-command.github.io/">
+<link rel="alternate" hreflang="fr" href="https://human-in-command.github.io/fr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://human-in-command.github.io/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://human-in-command.github.io/zh-Hant/">
+<link rel="alternate" hreflang="es" href="https://human-in-command.github.io/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://human-in-command.github.io/pt-BR/">
+<link rel="alternate" hreflang="de" href="https://human-in-command.github.io/de/">
+<link rel="alternate" hreflang="ja" href="https://human-in-command.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://human-in-command.github.io/ko/">
+<link rel="alternate" hreflang="ru" href="https://human-in-command.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://human-in-command.github.io/uk/">
+<link rel="alternate" hreflang="tr" href="https://human-in-command.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://human-in-command.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Human in Command">
+<meta property="og:title" content="Human in Command — Humanos e IA. Una sola trama.">
+<meta property="og:description" content="Herramientas libres y locales donde los agentes de IA y las personas forman un solo equipo, y deciden las personas. Odea orquesta tus agentes, Visum vela por tus conversaciones. Los límites se aplican en el código.">
+<meta property="og:url" content="https://human-in-command.github.io/es/">
+<meta property="og:image" content="https://human-in-command.github.io/assets/share-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El emblema de Human in Command: hilos violetas de agentes y un hilo dorado humano atraviesan el anillo y salen de él en una sola trenza.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Human in Command — Humanos e IA. Una sola trama.">
+<meta name="twitter:description" content="Herramientas libres y locales donde los agentes de IA y las personas forman un solo equipo, y deciden las personas. Odea orquesta tus agentes, Visum vela por tus conversaciones. Los límites se aplican en el código.">
+<meta name="twitter:image" content="https://human-in-command.github.io/assets/share-es.jpg">
+<meta name="twitter:image:alt" content="El emblema de Human in Command: hilos violetas de agentes y un hilo dorado humano atraviesan el anillo y salen de él en una sola trenza.">
+<meta name="theme-color" content="#0d0e10">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Human in Command",
+  "url": "https://human-in-command.github.io/es/",
+  "logo": "https://human-in-command.github.io/assets/logo.png",
+  "description": "Herramientas libres y locales donde los agentes de IA y las personas forman un solo equipo, y deciden las personas. Odea orquesta tus agentes, Visum vela por tus conversaciones. Los límites se aplican en el código.",
+  "sameAs": [
+    "https://github.com/human-in-command"
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<canvas id="threads" width="1" height="1" aria-hidden="true"></canvas>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="./"><img src="../assets/emblem/mark-120.webp" alt="" width="34" height="34">Human in Command</a>
+  <a class="l" href="https://human-in-command.github.io/odea/es/">Odea</a>
+  <a class="l" href="https://human-in-command.github.io/visum/es/">Visum</a>
+  <a class="l" href="https://github.com/human-in-command">GitHub ↗</a>
+  <details class="lang-pick" id="lang">
+    <summary aria-label="Elegir idioma" title="Elegir idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg><span>ES</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.2 6 7.8l3.5-3.6"/></svg></summary>
+    <ul aria-label="Idiomas">
+      <li><a href="../" hreflang="en" lang="en">English</a></li>
+      <li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+      <li><a href="../es/" hreflang="es" lang="es" aria-current="page">Español</a></li>
+      <li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
+      <li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="../uk/" hreflang="uk" lang="uk">Українська</a></li>
+      <li><a href="../tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+    </ul>
+  </details>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Humanos e IA. <em id="thread-words">Una sola trama.</em></h1>
+    <p class="sub">Herramientas libres y autoalojadas donde las personas y agentes de IA oficiales trabajan en equipo, y deciden las personas. Odea orquesta tus agentes, Visum vela por tus conversaciones.</p>
+    <div class="cta">
+      <a class="btn h" href="https://human-in-command.github.io/odea/es/">Descubrir Odea</a>
+      <a class="btn" href="https://human-in-command.github.io/visum/es/">Descubrir Visum</a>
+    </div>
+  </div>
+  <div class="mark" role="img" aria-label="El emblema de Human in Command: una media luna blanca y una media luna dorada se cierran en un solo anillo alrededor de una esfera luminosa">
+    <div class="glow"></div>
+    <img src="../assets/emblem/ring-gold.webp" alt="" width="1200" height="1200">
+    <img src="../assets/emblem/ring-white.webp" alt="" width="1200" height="1200">
+    <img src="../assets/emblem/orb.webp" alt="" width="1200" height="1200">
+  </div>
+</div></section>
+
+<section class="projects" aria-label="Proyectos"><div class="wrap">
+
+  <article class="row has-thumb"><i class="node"></i>
+    <div class="info">
+      <h2><a href="https://human-in-command.github.io/odea/es/">Odea</a></h2>
+      <p>Espacio autoalojado donde tu equipo y tus agentes de IA oficiales colaboran en hilos compartidos, con decisiones en un clic, paneles de revisión multiformato y reglas ZDR aplicadas en el servidor. Con o sin Git.</p>
+      <div class="links">
+        <a class="go" href="https://human-in-command.github.io/odea/es/"><span>Descubrir Odea</span><i aria-hidden="true">→</i></a>
+        <a href="https://github.com/human-in-command/odea/releases/latest">Versiones</a>
+        <a href="https://github.com/human-in-command/odea">GitHub ↗</a>
+        <a class="m" href="https://human-in-command.github.io/odea/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <a class="thumb" href="https://human-in-command.github.io/odea/es/" aria-label="Descubrir Odea">
+      <img src="../assets/odea-en.webp" alt="Vista Red de Odea en 3D, mostrando los proyectos como discos, los agentes activos como columnas crecientes, una persona en el centro y las demás alrededor" width="1920" height="1080" loading="lazy">
+    </a>
+  </article>
+
+  <article class="row has-thumb"><i class="node"></i>
+    <div class="info">
+      <h2><a href="https://human-in-command.github.io/visum/es/">Visum</a></h2>
+      <p>Un único binario Go local que guarda tu correo, Teams y agenda en SQLite, transmite lo esencial a tus agentes e impone en el código un cerrojo de envío: nada sale sin tu aprobación o un mandato que hayas dado.</p>
+      <div class="links">
+        <a class="go" href="https://human-in-command.github.io/visum/es/"><span>Descubrir Visum</span><i aria-hidden="true">→</i></a>
+        <a href="https://github.com/human-in-command/visum/releases/latest">Versiones</a>
+        <a href="https://github.com/human-in-command/visum">GitHub ↗</a>
+        <a class="m" href="https://human-in-command.github.io/visum/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <a class="thumb" href="https://human-in-command.github.io/visum/es/" aria-label="Vista previa de la arquitectura local de Visum">
+      <img src="https://human-in-command.github.io/visum/assets/diagram-es.webp" alt="Tu agente de IA ejecuta Visum. Visum y su archivo SQLite están en tu equipo; Visum lee Microsoft 365, Gmail, tus buzones IMAP y tu teléfono (SMS, WhatsApp, Google Messages), y envía con tu visa." width="1920" height="1240" loading="lazy">
+    </a>
+  </article>
+
+  <a class="row next" href="https://github.com/human-in-command"><i class="node"></i>
+    <span class="nm">El hilo continúa.</span>
+    <p>Nuevos proyectos se unirán a él. Síguelos en GitHub ↗</p>
+  </a>
+
+</div></section>
+</main>
+
+<footer class="credits"><div class="wrap">
+  <div>
+    <h2>Compañeros de trama</h2>
+    <p>No lo hemos construido todo, y otros proyectos libres trabajan cada día junto a los nuestros: <a href="https://ollama.com/">Ollama</a>, <a href="https://docs.vllm.ai/">vLLM</a>, <a href="https://opencode.ai/">OpenCode</a> y <a href="https://onnxruntime.ai/">ONNX Runtime</a> para los modelos locales, los agentes abiertos y la búsqueda en tu equipo.</p>
+    <p style="margin-top:10px">GNU AGPL-3.0 — el uso interno sin modificaciones nunca obliga a publicar tus propios repositorios; el código fuente debe entregarse solo si distribuyes o expones en red una versión modificada.</p>
+  </div>
+  <nav aria-label="Organización">
+    <a href="https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md">Contribuir</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/AI_POLICY.md">Política de IA</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/SECURITY.md">Seguridad</a>
+    <a href="https://human-in-command.github.io/llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
+
+<script src="../threads.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>

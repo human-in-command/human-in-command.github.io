@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human in Command — 讓人與 AI 代理組成一個團隊的開源工具</title>
+<meta name="description" content="開源、本機優先的工具，讓 AI 代理與人組成一個團隊，由人做決定。Odea 編排你的代理，Visum 守護你的往來訊息。限制由程式碼強制執行。">
+<link rel="canonical" href="https://human-in-command.github.io/zh-Hant/">
+<link rel="alternate" hreflang="en" href="https://human-in-command.github.io/">
+<link rel="alternate" hreflang="fr" href="https://human-in-command.github.io/fr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://human-in-command.github.io/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://human-in-command.github.io/zh-Hant/">
+<link rel="alternate" hreflang="es" href="https://human-in-command.github.io/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://human-in-command.github.io/pt-BR/">
+<link rel="alternate" hreflang="de" href="https://human-in-command.github.io/de/">
+<link rel="alternate" hreflang="ja" href="https://human-in-command.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://human-in-command.github.io/ko/">
+<link rel="alternate" hreflang="ru" href="https://human-in-command.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://human-in-command.github.io/uk/">
+<link rel="alternate" hreflang="tr" href="https://human-in-command.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://human-in-command.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Human in Command">
+<meta property="og:title" content="Human in Command — 人與 AI。織成一體。">
+<meta property="og:description" content="開源、本機優先的工具，讓 AI 代理與人組成一個團隊，由人做決定。Odea 編排你的代理，Visum 守護你的往來訊息。限制由程式碼強制執行。">
+<meta property="og:url" content="https://human-in-command.github.io/zh-Hant/">
+<meta property="og:image" content="https://human-in-command.github.io/assets/share-zh-Hant.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Human in Command 標誌：代表代理的紫色絲線和一條代表人的金色絲線穿過圓環，合成一股辮子從另一側穿出。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Human in Command — 人與 AI。織成一體。">
+<meta name="twitter:description" content="開源、本機優先的工具，讓 AI 代理與人組成一個團隊，由人做決定。Odea 編排你的代理，Visum 守護你的往來訊息。限制由程式碼強制執行。">
+<meta name="twitter:image" content="https://human-in-command.github.io/assets/share-zh-Hant.jpg">
+<meta name="twitter:image:alt" content="Human in Command 標誌：代表代理的紫色絲線和一條代表人的金色絲線穿過圓環，合成一股辮子從另一側穿出。">
+<meta name="theme-color" content="#0d0e10">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Human in Command",
+  "url": "https://human-in-command.github.io/zh-Hant/",
+  "logo": "https://human-in-command.github.io/assets/logo.png",
+  "description": "開源、本機優先的工具，讓 AI 代理與人組成一個團隊，由人做決定。Odea 編排你的代理，Visum 守護你的往來訊息。限制由程式碼強制執行。",
+  "sameAs": [
+    "https://github.com/human-in-command"
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/fonts/fonts-cjk.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<canvas id="threads" width="1" height="1" aria-hidden="true"></canvas>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="./"><img src="../assets/emblem/mark-120.webp" alt="" width="34" height="34">Human in Command</a>
+  <a class="l" href="https://human-in-command.github.io/odea/zh-Hant/">Odea</a>
+  <a class="l" href="https://human-in-command.github.io/visum/zh-Hant/">Visum</a>
+  <a class="l" href="https://github.com/human-in-command">GitHub ↗</a>
+  <details class="lang-pick" id="lang">
+    <summary aria-label="選擇語言" title="選擇語言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg><span>繁中</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.2 6 7.8l3.5-3.6"/></svg></summary>
+    <ul aria-label="語言">
+      <li><a href="../" hreflang="en" lang="en">English</a></li>
+      <li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a></li>
+      <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="../pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li>
+      <li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="../uk/" hreflang="uk" lang="uk">Українська</a></li>
+      <li><a href="../tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+    </ul>
+  </details>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>人與 AI。 <em id="thread-words">織成一體。</em></h1>
+    <p class="sub">開源、可自架的工具，讓人與官方 AI 代理在同一個團隊中協作，由人做決定。Odea 編排你的代理，Visum 守護你的往來訊息。</p>
+    <div class="cta">
+      <a class="btn h" href="https://human-in-command.github.io/odea/zh-Hant/">認識 Odea</a>
+      <a class="btn" href="https://human-in-command.github.io/visum/zh-Hant/">認識 Visum</a>
+    </div>
+  </div>
+  <div class="mark" role="img" aria-label="Human in Command 標誌：一彎白色新月與一彎金色新月合成一個圓環，環繞著一顆發光的球體">
+    <div class="glow"></div>
+    <img src="../assets/emblem/ring-gold.webp" alt="" width="1200" height="1200">
+    <img src="../assets/emblem/ring-white.webp" alt="" width="1200" height="1200">
+    <img src="../assets/emblem/orb.webp" alt="" width="1200" height="1200">
+  </div>
+</div></section>
+
+<section class="projects" aria-label="專案"><div class="wrap">
+
+  <article class="row has-thumb"><i class="node"></i>
+    <div class="info">
+      <h2><a href="https://human-in-command.github.io/odea/zh-Hant/">Odea</a></h2>
+      <p>自架的工作空間，讓你的團隊和官方 AI 代理在共用討論串中協作：一鍵決策、多格式審閱看板、伺服器端強制執行的 ZDR 規則。有沒有 Git 都能用。</p>
+      <div class="links">
+        <a class="go" href="https://human-in-command.github.io/odea/zh-Hant/"><span>認識 Odea</span><i aria-hidden="true">→</i></a>
+        <a href="https://github.com/human-in-command/odea/releases/latest">版本</a>
+        <a href="https://github.com/human-in-command/odea">GitHub ↗</a>
+        <a class="m" href="https://human-in-command.github.io/odea/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <a class="thumb" href="https://human-in-command.github.io/odea/zh-Hant/" aria-label="認識 Odea">
+      <img src="../assets/odea-en.webp" alt="Odea 3D 網路檢視，專案呈現為圓盤，運作中的代理為上升立柱，一人居中，其他人環繞四周" width="1920" height="1080" loading="lazy">
+    </a>
+  </article>
+
+  <article class="row has-thumb"><i class="node"></i>
+    <div class="info">
+      <h2><a href="https://human-in-command.github.io/visum/zh-Hant/">Visum</a></h2>
+      <p>單一本機 Go 執行檔，把你的郵件、Teams 和行事曆保存在 SQLite 中，將要緊的內容轉給你的代理，並在程式碼中設下傳送閘門：未經你核准或你給出的授權，任何內容都不會送出。</p>
+      <div class="links">
+        <a class="go" href="https://human-in-command.github.io/visum/zh-Hant/"><span>認識 Visum</span><i aria-hidden="true">→</i></a>
+        <a href="https://github.com/human-in-command/visum/releases/latest">版本</a>
+        <a href="https://github.com/human-in-command/visum">GitHub ↗</a>
+        <a class="m" href="https://human-in-command.github.io/visum/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <a class="thumb" href="https://human-in-command.github.io/visum/zh-Hant/" aria-label="Visum 本機架構預覽">
+      <img src="https://human-in-command.github.io/visum/assets/diagram-zh-Hant.webp" alt="你的 AI 代理執行 Visum。Visum 及其 SQLite 檔案在你的電腦上；Visum 讀取 Microsoft 365、Gmail、你的 IMAP 信箱和手機（簡訊、WhatsApp、Google Messages），並憑你的簽證傳送。" width="1920" height="1240" loading="lazy">
+    </a>
+  </article>
+
+  <a class="row next" href="https://github.com/human-in-command"><i class="node"></i>
+    <span class="nm">絲線仍在延續。</span>
+    <p>更多專案將織入其中。到 GitHub 關注 ↗</p>
+  </a>
+
+</div></section>
+</main>
+
+<footer class="credits"><div class="wrap">
+  <div>
+    <h2>同織夥伴</h2>
+    <p>並非一切都由我們打造，還有其他開源專案每天與我們的專案協同運作：<a href="https://ollama.com/">Ollama</a>、<a href="https://docs.vllm.ai/">vLLM</a>、<a href="https://opencode.ai/">OpenCode</a> 和 <a href="https://onnxruntime.ai/">ONNX Runtime</a>，用於本機模型、開放的代理和本機搜尋。</p>
+    <p style="margin-top:10px">GNU AGPL-3.0 — 未經修改的內部使用，絕不要求你公開自己的儲存庫；只有當你散布修改版本或透過網路提供修改版本時，才必須提供原始碼。</p>
+  </div>
+  <nav aria-label="組織">
+    <a href="https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md">參與貢獻</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/AI_POLICY.md">AI 政策</a>
+    <a href="https://github.com/human-in-command/.github/blob/main/SECURITY.md">安全性</a>
+    <a href="https://human-in-command.github.io/llms.txt">llms.txt</a>
+  </nav>
+</div></footer>
+
+<script src="../threads.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>

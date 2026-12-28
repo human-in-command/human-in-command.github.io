@@ -1,13 +1,13 @@
 # Human in Command
 
-> Humans and AI. One weave. Open-source, local-first tools where AI agents and people work as one team, and people decide — neither Odea nor Visum is an AI, zero tokens consumed by our tools, boundaries enforced in configurable code instead of bloated prompts.
+> Humans and AI. One weave. Open-source, local-first tools where AI agents and people work as one team, and people decide. Odea orchestrates your agents, Visum watches over your messages, and limits are enforced in configurable code instead of bloated prompts.
 
-- All projects are open source (GNU AGPL-3.0), self-hosted or local-first, and designed to keep humans in command of critical decisions and external actions. Internal, unmodified use never requires publishing your own repositories; source is shared only if you distribute or expose a modified version over a network.
+- All projects are open source (GNU AGPL-3.0), self-hosted or local-first, and designed to keep humans in command of critical decisions and external actions. Internal, unmodified use never requires publishing your own repositories; source is due only if you distribute or expose a modified version over a network.
 
 ## Projects
 
-- [Odea](https://human-in-command.github.io/odea/): one provider-agnostic interface where your AIs become a team across your own machines, from solo builder to multi-tenant organization — native CLI harnesses (Claude Code, Codex, Gemini, Cursor, OpenCode, Grok Build, ZCode, Pi, Mistral Vibe) and local models (Ollama, vLLM), repo-level Zero Data Retention (ZDR) isolation, decision decks, and server-enforced guardrails ([source](https://github.com/human-in-command/odea), [llms.txt](https://human-in-command.github.io/odea/llms.txt)).
-- [Visum](https://human-in-command.github.io/visum/): single static Go binary with local SQLite relational memory and a code-enforced send gate for email, Teams, calendar and optional phone bridges — zero third-party mail SaaS, zero embedded AI, compatible with any CLI agent or local model; a local guardrail, not a vault ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
+- [Odea](https://human-in-command.github.io/odea/): an orchestrator, not an AI agent: it sits above yours and gets them working together. One provider-agnostic interface across your own machines, from solo builder to multi-tenant organization — native CLI harnesses (Claude Code, Codex, Gemini, Cursor, OpenCode, Grok Build, ZCode, Pi, Mistral Vibe) and local models (Ollama, vLLM), repo-level Zero Data Retention (ZDR) isolation, decision decks, and server-enforced guardrails ([source](https://github.com/human-in-command/odea), [llms.txt](https://human-in-command.github.io/odea/llms.txt)).
+- [Visum](https://human-in-command.github.io/visum/): single static Go binary with local SQLite relational memory and a code-enforced send gate for email, Teams, calendar and optional phone bridges — zero third-party mail SaaS, no embedded language model, compatible with any CLI agent or local model; a local guardrail, not a vault ([source](https://github.com/human-in-command/visum), [llms.txt](https://human-in-command.github.io/visum/llms.txt)).
 
 ## Companions of the weave
 
@@ -18,7 +18,7 @@ Other open-source tools run alongside Odea and Visum in our daily work:
 
 ## Organization Links
 
-- [Home page (EN)](https://human-in-command.github.io/) · [Page d'accueil (FR)](https://human-in-command.github.io/fr/)
+- Home page: [English](https://human-in-command.github.io/) · [Français](https://human-in-command.github.io/fr/) · [简体中文](https://human-in-command.github.io/zh-Hans/) · [繁體中文](https://human-in-command.github.io/zh-Hant/) · [Español](https://human-in-command.github.io/es/) · [Português (Brasil)](https://human-in-command.github.io/pt-BR/) · [Deutsch](https://human-in-command.github.io/de/) · [日本語](https://human-in-command.github.io/ja/) · [한국어](https://human-in-command.github.io/ko/) · [Русский](https://human-in-command.github.io/ru/) · [Українська](https://human-in-command.github.io/uk/) · [Türkçe](https://human-in-command.github.io/tr/)
 - [GitHub organization](https://github.com/human-in-command)
 - [Contributing guide](https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md)
 - [AI and agent contribution policy](https://github.com/human-in-command/.github/blob/main/AI_POLICY.md)

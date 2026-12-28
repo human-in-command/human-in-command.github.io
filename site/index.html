@@ -5,15 +5,25 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="Sy9JNbuUcP8V8R5mPneI7W3wHcv70Rd_tEPbB6cCjQ0" />
 <title>Human in Command — Open-source tools where people and AI agents work as one team</title>
-<meta name="description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.">
+<meta name="description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Odea orchestrates your agents, Visum watches over your messages. Limits are enforced in code.">
 <link rel="canonical" href="https://human-in-command.github.io/">
 <link rel="alternate" hreflang="en" href="https://human-in-command.github.io/">
 <link rel="alternate" hreflang="fr" href="https://human-in-command.github.io/fr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://human-in-command.github.io/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://human-in-command.github.io/zh-Hant/">
+<link rel="alternate" hreflang="es" href="https://human-in-command.github.io/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://human-in-command.github.io/pt-BR/">
+<link rel="alternate" hreflang="de" href="https://human-in-command.github.io/de/">
+<link rel="alternate" hreflang="ja" href="https://human-in-command.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://human-in-command.github.io/ko/">
+<link rel="alternate" hreflang="ru" href="https://human-in-command.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://human-in-command.github.io/uk/">
+<link rel="alternate" hreflang="tr" href="https://human-in-command.github.io/tr/">
 <link rel="alternate" hreflang="x-default" href="https://human-in-command.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Human in Command">
 <meta property="og:title" content="Human in Command — Humans and AI. One weave.">
-<meta property="og:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.">
+<meta property="og:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Odea orchestrates your agents, Visum watches over your messages. Limits are enforced in code.">
 <meta property="og:url" content="https://human-in-command.github.io/">
 <meta property="og:image" content="https://human-in-command.github.io/assets/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,7 +31,7 @@
 <meta property="og:image:alt" content="The Human in Command emblem: violet agent threads and one golden human thread cross the ring and leave it as a single braid.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Human in Command — Humans and AI. One weave.">
-<meta name="twitter:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.">
+<meta name="twitter:description" content="Open-source, local-first tools where AI agents and people work as one team, and people decide. Odea orchestrates your agents, Visum watches over your messages. Limits are enforced in code.">
 <meta name="twitter:image" content="https://human-in-command.github.io/assets/share.jpg">
 <meta name="twitter:image:alt" content="The Human in Command emblem: violet agent threads and one golden human thread cross the ring and leave it as a single braid.">
 <meta name="theme-color" content="#0d0e10">
@@ -32,7 +42,7 @@
   "name": "Human in Command",
   "url": "https://human-in-command.github.io/",
   "logo": "https://human-in-command.github.io/assets/logo.png",
-  "description": "Open-source, local-first tools where AI agents and people work as one team, and people decide. Neither Odea nor Visum is an AI: no model inside, boundaries enforced in code.",
+  "description": "Open-source, local-first tools where AI agents and people work as one team, and people decide. Odea orchestrates your agents, Visum watches over your messages. Limits are enforced in code.",
   "sameAs": [
     "https://github.com/human-in-command"
   ]
@@ -44,10 +54,20 @@
 <script>
 document.documentElement.classList.add('js');
 try {
-  const q = new URLSearchParams(location.search).get('lang');
-  if (q === 'fr') { localStorage.setItem('hic.site.lang', 'fr'); location.replace('fr/' + location.hash); }
-  else if (q === 'en') { localStorage.setItem('hic.site.lang', 'en'); }
-  else if (!localStorage.getItem('hic.site.lang') && (navigator.language || '').toLowerCase().startsWith('fr')) { location.replace('fr/' + location.hash); }
+  const DIRS = {"en": "", "fr": "fr/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "es": "es/", "pt-BR": "pt-BR/", "de": "de/", "ja": "ja/", "ko": "ko/", "ru": "ru/", "uk": "uk/", "tr": "tr/"}, codes = Object.keys(DIRS), store = localStorage;
+  const known = (s) => codes.find((c) => c.toLowerCase() === (s || '').toLowerCase());
+  const match = (raw) => {
+    const t = (raw || '').toLowerCase().replace(/_/g, '-');
+    if (/^zh\b/.test(t)) return known(/-(hant|tw|hk|mo)\b/.test(t) ? 'zh-Hant' : 'zh-Hans');
+    if (/^pt\b/.test(t)) return known('pt-BR');
+    return known(t) || known(t.split('-')[0]);
+  };
+  const query = new URLSearchParams(location.search), asked = known(query.get('lang'));
+  let code = asked || known(store.getItem('hic.site.lang'));
+  if (asked) store.setItem('hic.site.lang', asked);
+  else if (!code && !store.getItem('hic.site.lang.seen')) code = (navigator.languages || [navigator.language]).map(match).find(Boolean);
+  store.setItem('hic.site.lang.seen', '1');
+  if (code && code !== 'en') { query.delete('lang'); location.replace(DIRS[code] + (query.size ? '?' + query : '') + location.hash); }
 } catch (e) { /* storage may be blocked */ }
 </script>
 </head>
@@ -59,14 +79,30 @@ try {
   <a class="l" href="https://human-in-command.github.io/odea/">Odea</a>
   <a class="l" href="https://human-in-command.github.io/visum/">Visum</a>
   <a class="l" href="https://github.com/human-in-command">GitHub ↗</a>
-  <a class="lang" href="fr/" hreflang="fr" lang="fr" aria-label="Version française" onclick="try{localStorage.setItem('hic.site.lang','fr')}catch(e){}"><b class="on">EN</b><i>/</i><b>FR</b></a>
+  <details class="lang-pick" id="lang">
+    <summary aria-label="Choose language" title="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg><span>EN</span><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.2 6 7.8l3.5-3.6"/></svg></summary>
+    <ul aria-label="Languages">
+      <li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li>
+      <li><a href="fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+      <li><a href="es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="ko/" hreflang="ko" lang="ko">한국어</a></li>
+      <li><a href="ru/" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="uk/" hreflang="uk" lang="uk">Українська</a></li>
+      <li><a href="tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+    </ul>
+  </details>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
   <div>
     <h1>Humans and AI. <em id="thread-words">One weave.</em></h1>
-    <p class="sub">Open-source, self-hosted tools where people and official AI agents work in one team, and people decide. Neither Odea nor Visum is an AI: no model inside, no tokens to buy.</p>
+    <p class="sub">Open-source, self-hosted tools where people and official AI agents work in one team, and people decide. Odea orchestrates your agents, Visum watches over your messages.</p>
     <div class="cta">
       <a class="btn h" href="https://human-in-command.github.io/odea/">Explore Odea</a>
       <a class="btn" href="https://human-in-command.github.io/visum/">Explore Visum</a>
@@ -82,7 +118,6 @@ try {
 
 <section class="projects" aria-label="Projects"><div class="wrap">
 
-  <!-- To add a project, copy one of the articles below: the braid ties its knot on each .node by itself. -->
   <article class="row has-thumb"><i class="node"></i>
     <div class="info">
       <h2><a href="https://human-in-command.github.io/odea/">Odea</a></h2>
@@ -94,8 +129,8 @@ try {
         <a class="m" href="https://human-in-command.github.io/odea/llms.txt">llms.txt</a>
       </div>
     </div>
-    <a class="thumb" href="https://human-in-command.github.io/odea/" aria-label="Preview of the Odea Review Deck interface">
-      <img src="https://human-in-command.github.io/odea/assets/img/deck-en.jpg" alt="Odea Review Deck showing deliverables side by side with Keep and Redo controls" width="2200" height="1310" loading="lazy">
+    <a class="thumb" href="https://human-in-command.github.io/odea/" aria-label="Explore Odea">
+      <img src="assets/odea-en.webp" alt="Odea Network view in 3D, showing live projects as discs, active agents as rising columns, one person at the center and the others around" width="1920" height="1080" loading="lazy">
     </a>
   </article>
 
@@ -111,7 +146,7 @@ try {
       </div>
     </div>
     <a class="thumb" href="https://human-in-command.github.io/visum/" aria-label="Preview of the Visum local architecture">
-      <img src="https://human-in-command.github.io/visum/assets/visum-architecture.png" alt="Visum local architecture: email, Teams and calendar stored in local SQLite behind a code-enforced send gate" width="2560" height="1412" loading="lazy">
+      <img src="https://human-in-command.github.io/visum/assets/diagram-en.webp" alt="Your AI agent runs Visum. Visum and its SQLite file are on your machine; Visum reads Microsoft 365, Gmail, IMAP mailboxes and your phone (SMS, WhatsApp, Google Messages), and sends with your visa." width="1920" height="1240" loading="lazy">
     </a>
   </article>
 
@@ -127,7 +162,7 @@ try {
   <div>
     <h2>Companions of the weave</h2>
     <p>We did not build everything, and other open-source projects work alongside ours every day: <a href="https://ollama.com/">Ollama</a>, <a href="https://docs.vllm.ai/">vLLM</a>, <a href="https://opencode.ai/">OpenCode</a> and <a href="https://onnxruntime.ai/">ONNX Runtime</a> for local models, open agents and on-device search.</p>
-    <p style="margin-top:10px">GNU AGPL-3.0 — internal, unmodified use never requires publishing your own repositories; source is shared only if you distribute or expose a modified version over a network.</p>
+    <p style="margin-top:10px">GNU AGPL-3.0 — internal, unmodified use never requires publishing your own repositories; source is due only if you distribute or expose a modified version over a network.</p>
   </div>
   <nav aria-label="Organization">
     <a href="https://github.com/human-in-command/.github/blob/main/CONTRIBUTING.md">Contributing</a>
@@ -138,5 +173,6 @@ try {
 </div></footer>
 
 <script src="threads.js"></script>
+<script src="lang.js"></script>
 </body>
 </html>
